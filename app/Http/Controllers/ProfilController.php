@@ -8,8 +8,9 @@ class ProfilController extends Controller
 {
     public function profil(){
         $data = array(
-            'title' => 'Profil'
+            'title'         =>      'Profil',
+            "menuProfil"    =>      "active"
         );
-        return view('profil');
+        return view('profil', $data);
     }//
 }

@@ -31,7 +31,7 @@
         <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
 
             <!-- Sidebar - Brand -->
-            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="{{ route('dashboard')}}">
                 <div class="sidebar-brand-icon">
                     <i class="fas fa-tasks"></i>
                 </div>
@@ -47,12 +47,12 @@
 
             <!-- Nav Item - Dashboard -->
             <li class="nav-item {{ $menuDashboard ?? '' }}">
-                <a class="nav-link" href="index.html">
+                <a class="nav-link" href="{{ route('dashboard')}}">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
                     <span>Dashboard</span></a>
             </li>
 
-            <li class="nav-item">
+            <li class="nav-item {{ $menuProfil ?? '' }}">
                 <a class="nav-link" href="{{ route('profil')}}">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
                     <span>Profile</span></a>
@@ -202,7 +202,7 @@
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
                     <div class="copyright text-center my-auto">
-                        <span>Copyright &copy; Your Website 2020</span>
+                        <span>Copyright &copy; 2024 Dinas Komunikasi dan Informatika Kabupaten Gresik</span>
                     </div>
                 </div>
             </footer>

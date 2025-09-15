@@ -36,6 +36,8 @@ Route::get('register',[AuthController::class, 'register'])->name('register');
 Route::get('profil',[ProfilController::class, 'profil'])->name('profil');
 
 Route::get('akses',[AksesController::class, 'akses'])->name('akses');
+Route::get('akses/create',[AksesController::class, 'create'])->name('akses.create');
+Route::post('akses/store',[AksesController::class, 'store'])->name('akses.store');
 
 Route::get('pengguna',[PenggunaController::class, 'pengguna'])->name('pengguna');
 
